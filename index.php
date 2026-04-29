@@ -89,9 +89,9 @@ echo "<br>";
 
 $podmet = ["Matous", "Sam", "Vasek", "Max", "Anicka", "Filip", "Vincent", "Bruno"];
 $prisudek = ["krade", "vidí", "mlátí", "křičí na"];
-$predmet = ["Vaška", "jídlo", "lampu", "televizi"];
+$predmet = ["Vaška", "jídlo", "lampu", "televizi", "rozvrh"];
 
-echo ($podmet[rand(0,7)]." ".$prisudek[rand(0,3)]." ".$predmet[rand(0,3)]) 
+echo ($podmet[rand(0,7)]." ".$prisudek[rand(0,3)]." ".$predmet[rand(0,4)]) 
 
 ?>
 
